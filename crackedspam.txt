@@ -1,2 +1,2 @@
-crackedspam = true
+crackedspam = false
 spam = https://t.me/Minionscheats/3417
