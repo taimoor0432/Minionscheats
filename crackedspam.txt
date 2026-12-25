@@ -1,2 +1,2 @@
 crackedspam = true
-spam = https://t.me/Minionscheats
+spam = https://t.me/Minionscheats/3417
